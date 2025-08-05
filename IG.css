@@ -1,0 +1,53 @@
+.gram {
+  font-style: italic;
+  font-family: Proxima Nova;
+  font-size: 32px;
+}
+
+body {
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Helvetica Neue", Arial, sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+nav ul {
+  list-style: none;
+  padding: 20px;
+}
+
+nav ul li {
+  margin: 10px 0;
+  font-size: 17px;
+  font-weight: 500;
+}
+.pics img {
+  display: block;
+  margin: auto;
+}
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100vh;
+  border-right: 1px solid #ddd;
+  padding: 20px 10px;
+}
+/* .suggestions {
+  width: 100%;
+  padding: 20px;
+}
+.suggest {
+  float: right;
+  width: 100px;
+  height: auto;
+} */
+.pop-up {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 300px;
+  height: 80px;
+  z-index: 1000;
+}
